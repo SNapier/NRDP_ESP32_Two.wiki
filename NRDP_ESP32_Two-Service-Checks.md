@@ -1,7 +1,3 @@
-# NRDP_ESP32_Two Service Checks
-
-***
-
 ## NRDP_ESP32_Two Service Checks
 Total Count: 9 (Includes HostCheck)
 ![NagiosXIServiceChecks](https://github.com/SNapier/NRDP_ESP32_Two/blob/master/docs/two_nagios_hostServices.PNG)
