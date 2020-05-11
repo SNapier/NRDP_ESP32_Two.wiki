@@ -1,6 +1,3 @@
-# Usage
-***
-
 ## How to use nrdp_esp32_two.ino
 The example will not work out of the box. You must make some changes to the networking and NRDP server configuration.
 WiFi Connection Settings
