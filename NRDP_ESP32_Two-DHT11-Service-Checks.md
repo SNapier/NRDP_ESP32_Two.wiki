@@ -1,4 +1,4 @@
-## NRDP_ESP32_Two DHT11 Service Checks
+## NRDP_ESP32_Two Default DHT11 Service Checks
 Total Count: 9 (Includes HostCheck)
 ![NagiosXIServiceChecks](https://github.com/SNapier/NRDP_ESP32_Two/blob/master/docs/two_nagios_hostServices.PNG)
 
